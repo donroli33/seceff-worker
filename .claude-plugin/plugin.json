@@ -1,0 +1,35 @@
+{
+  "name": "seceff-worker",
+  "version": "1.0.0",
+  "description": "Secure and efficient workers beside Claude Code: give 1 or more tasks to other models (Kimi, GLM, DeepSeek, local models and others). Files are scanned for secrets and personal data, each worker runs apart in a sandbox, and you start each one with a click.",
+  "author": {
+    "name": "nilsba33"
+  },
+  "homepage": "https://github.com/nilsba33/seceff-worker",
+  "repository": "https://github.com/nilsba33/seceff-worker",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "max_runs": {
+      "type": "number",
+      "title": "Workers at the same time",
+      "description": "Highest number of workers at the same time. More started workers wait.",
+      "default": 3,
+      "required": false
+    },
+    "max_turns": {
+      "type": "number",
+      "title": "Turns for each run",
+      "description": "A run ends after this number of turns.",
+      "default": 30,
+      "required": false
+    },
+    "max_minutes": {
+      "type": "number",
+      "title": "Minutes for each run",
+      "description": "A run ends after this time.",
+      "default": 45,
+      "required": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -2 83 12" role="img" aria-label="The sentry of the SecEff Worker walks to and fro with its shield">
+<style>
+.walk{animation:walk 19.84s infinite}
+.turn{animation:turn 19.84s step-end infinite;transform-origin:6.5px 4px}
+.a{animation:a .32s step-end infinite}
+.b{visibility:hidden;animation:b .32s step-end infinite}
+@keyframes walk{0%{transform:translateX(0);animation-timing-function:steps(62)}50%{transform:translateX(62px);animation-timing-function:steps(62)}100%{transform:translateX(0)}}
+@keyframes turn{0%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
+@keyframes a{0%{visibility:visible}50%{visibility:hidden}}
+@keyframes b{0%{visibility:hidden}50%{visibility:visible}}
+@media (prefers-reduced-motion:reduce){.walk,.turn,.a,.b{animation:none}}
+</style>
+<rect x="-4" y="-2" width="83" height="12" rx="1.2" fill="#18181b"/>
+<g class="walk" shape-rendering="crispEdges"><g class="turn"><rect x="2" y="0" width="7" height="1" fill="#5fafd7"/><rect x="2" y="1" width="7" height="1" fill="#5fafd7"/><rect x="2" y="2" width="1" height="1" fill="#5fafd7"/><rect x="3" y="2" width="1" height="1" fill="#121212"/><rect x="4" y="2" width="3" height="1" fill="#5fafd7"/><rect x="7" y="2" width="1" height="1" fill="#121212"/><rect x="8" y="2" width="1" height="1" fill="#5fafd7"/><rect x="0" y="3" width="8" height="1" fill="#5fafd7"/><rect x="8" y="3" width="3" height="1" fill="#dadada"/><rect x="11" y="3" width="1" height="1" fill="#ffd75f"/><rect x="12" y="3" width="1" height="1" fill="#dadada"/><rect x="0" y="4" width="8" height="1" fill="#5fafd7"/><rect x="8" y="4" width="2" height="1" fill="#dadada"/><rect x="10" y="4" width="1" height="1" fill="#ffd75f"/><rect x="11" y="4" width="2" height="1" fill="#dadada"/><rect x="2" y="5" width="6" height="1" fill="#5fafd7"/><rect x="8" y="5" width="1" height="1" fill="#dadada"/><rect x="9" y="5" width="3" height="1" fill="#ffd75f"/><rect x="12" y="5" width="1" height="1" fill="#dadada"/><rect x="2" y="6" width="6" height="1" fill="#5fafd7"/><rect x="9" y="6" width="1" height="1" fill="#dadada"/><rect x="10" y="6" width="1" height="1" fill="#ffd75f"/><rect x="11" y="6" width="1" height="1" fill="#dadada"/><g class="a"><rect x="2" y="7" width="1" height="1" fill="#5fafd7"/><rect x="4" y="7" width="1" height="1" fill="#5fafd7"/><rect x="6" y="7" width="1" height="1" fill="#5fafd7"/><rect x="10" y="7" width="1" height="1" fill="#dadada"/></g><g class="b"><rect x="3" y="7" width="2" height="1" fill="#5fafd7"/><rect x="6" y="7" width="1" height="1" fill="#5fafd7"/><rect x="10" y="7" width="1" height="1" fill="#dadada"/></g></g></g>
+</svg>

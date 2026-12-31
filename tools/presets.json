@@ -1,0 +1,42 @@
+{
+ "kimi": {
+  "label": "Kimi", "url": "https://api.moonshot.ai/anthropic", "auth": "x-api-key", "context": 1048576,
+  "models": ["kimi-k3.1-pro", "kimi-k3.1-pro-highspeed", "kimi-k3"],
+  "effort": ["low", "medium", "high", "max"], "default": "max"
+ },
+ "abliteration": {
+  "label": "abliteration", "url": "https://api.abliteration.ai", "auth": "x-api-key", "context": 1000000,
+  "hint": "The key is a project API key and starts with ak_. The model arlen-1 needs a project in the region Global.",
+  "models": ["abliterated-model-large-v2", "arlen-1", "abliterated-model-large-flash-v2", "abliterated-model-large-flash", "abliterated-model"],
+  "effort": ["low", "high", "max"], "default": "max",
+  "details": {
+   "arlen-1": {"context": 1048576, "effort": ["low", "high", "max"], "default": "high"},
+   "abliterated-model-large-flash-v2": {"context": 1048576, "effort": ["low", "high", "max"], "default": "high"},
+   "abliterated-model-large-flash": {"context": 1048576, "effort": ["low", "high", "max"], "default": "high"},
+   "abliterated-model": {"context": 262144, "effort": [], "default": "high"}
+  }
+ },
+ "deepseek": {
+  "label": "DeepSeek", "url": "https://api.deepseek.com/anthropic", "auth": "x-api-key", "context": 1000000,
+  "models": ["deepseek-flash", "deepseek-v4-pro"],
+  "effort": ["low", "high", "max"], "default": "high"
+ },
+ "glm": {
+  "hint": "The key of the GLM Coding Plan.",
+  "label": "GLM (Z.AI)", "url": "https://api.z.ai/api/anthropic", "auth": "bearer", "context": 1000000,
+  "models": ["glm-5.4", "glm-5.3-flash"],
+  "effort": ["low", "high", "max"], "default": "max"
+ },
+ "openrouter": {
+  "hint": "Model names as on openrouter.ai, for example vendor/model.",
+  "label": "OpenRouter", "url": "https://openrouter.ai/api", "auth": "bearer", "context": 200000,
+  "models": [],
+  "effort": ["low", "medium", "high", "max"], "default": "high"
+ },
+ "ollama": {
+  "hint": "Model names as in “ollama list”. The model needs tools and a context of 64k or more.",
+  "label": "Ollama (on this Mac)", "url": "http://127.0.0.1:11434", "auth": "none", "context": 65536,
+  "models": [],
+  "effort": [], "default": "high"
+ }
+}

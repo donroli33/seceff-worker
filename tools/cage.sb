@@ -1,0 +1,16 @@
+(version 1)
+; Cage for the browser of the worker. browser_service.py sets the parameters.
+; Permits everything except the blocks below. A later rule wins over an earlier rule.
+(allow default)
+; Read: the home folder and all temp folders are blocked.
+(deny file-read-data (subpath (param "HOME")) (subpath "/private/tmp") (subpath "/private/var/folders"))
+(allow file-read-data (subpath (param "WORK")) (subpath (param "TMP")) (subpath (param "CACHE"))
+       (subpath (param "VENV")) (subpath (param "PYTHON")) (subpath (param "TOOLS")))
+; Write: only the work copy, the temp folder of the run and /dev.
+(deny file-write* (subpath "/"))
+(allow file-write* (subpath (param "WORK")) (subpath (param "TMP")) (subpath "/dev"))
+; The keychain is blocked.
+(deny mach-lookup (global-name "com.apple.SecurityServer") (global-name "com.apple.securityd")
+      (global-name "com.apple.securityd.xpc") (global-name "com.apple.secd") (global-name "com.apple.trustd.agent"))
+; No access to services on this Mac, so also not to the guard.
+(deny network-outbound (remote ip "localhost:*"))

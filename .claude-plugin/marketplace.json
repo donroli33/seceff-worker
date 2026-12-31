@@ -1,0 +1,14 @@
+{
+  "name": "seceff-worker",
+  "description": "SecEff Worker: secure and efficient workers on other models, started by you in a pane of Claude Code.",
+  "owner": {
+    "name": "nilsba33"
+  },
+  "plugins": [
+    {
+      "name": "seceff-worker",
+      "source": "./",
+      "description": "Secure and efficient workers beside Claude Code: give 1 or more tasks to other models (Kimi, GLM, DeepSeek, local models and others). Files are scanned for secrets and personal data, each worker runs apart in a sandbox, and you start each one with a click."
+    }
+  ]
+}

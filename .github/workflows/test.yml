@@ -1,0 +1,26 @@
+name: test
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'docs/**']
+  pull_request:
+    paths-ignore: ['**.md', 'docs/**']
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests with the Python of macOS
+        run: /usr/bin/python3 -m unittest discover -s tests -v
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Tests with Python 3.13
+        run: python3 -m unittest discover -s tests -v
